@@ -1,0 +1,6 @@
+controller\UserController.class
+test\ProductController.class
+controller\DeptController.class
+controller\ProductController.class
+test\UserController.class
+Entity\Departement.class
